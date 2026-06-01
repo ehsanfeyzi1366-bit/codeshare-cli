@@ -1,0 +1,49 @@
+{
+  "name": "@codeshareme/codeshare-cli",
+  "version": "1.2.2",
+  "description": "Official CLI for codeshare.me — push, pull and version-control your code snippets",
+  "homepage": "https://codeshare.me",
+  "license": "MIT",
+  "keywords": [
+    "codeshare",
+    "cli",
+    "code",
+    "snippets",
+    "version-control"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "cs": "dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "glob": "^10.4.1",
+    "ignore": "^5.3.1",
+    "diff": "^5.2.0",
+    "prompts": "^2.4.2",
+    "fs-extra": "^11.2.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/diff": "^5.2.1",
+    "@types/fs-extra": "^11.0.4",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0"
+  },
+  "type": "module"
+}
