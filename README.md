@@ -4,7 +4,7 @@
 
 Push, pull, diff and track the history of your Codeshare snippets just like you would with Git — without needing Git.
 
-**Version:** 1.2.1
+**Version:** 1.2.2
 
 ---
 
